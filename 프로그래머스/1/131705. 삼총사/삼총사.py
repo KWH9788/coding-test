@@ -3,6 +3,7 @@ def solution(number):
     
     n = len(number)
     
+    # 리스트의 서로 다른 3개 원소의 합이 0인 경우의 수 구하기
     for i in range(n):
         ni = number[i]
         for j in range(i+1, n):
